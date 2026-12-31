@@ -4,6 +4,9 @@ server {
     include /etc/nginx/includes/server_params.conf;
     include /etc/nginx/includes/proxy_params.conf;
 
+    # Home Assistant compresses for the browser, and would unpack this first.
+    gzip off;
+
     # The web interface loads its scripts and its stylesheets as one request
     # each, naming the files in the query string: "combined.js?a.js+b.js".
     # Home Assistant parses the query string into pairs on the way through and
