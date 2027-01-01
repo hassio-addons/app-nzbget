@@ -10,5 +10,5 @@
 # can both hold up the web server for a while.
 bashio::net.wait_for 6789 127.0.0.1 900
 
-bashio::log.info 'Starting NGINX...'
+bashio::log.info "Starting NGINX..."
 exec nginx
