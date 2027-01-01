@@ -20,7 +20,7 @@ set_config() {
     local value=${2}
 
     CONFIG_KEY="${key}" \
-    CONFIG_VALUE="${value}" \
+        CONFIG_VALUE="${value}" \
         awk '
             BEGIN {
                 key = ENVIRON["CONFIG_KEY"]
