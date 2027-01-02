@@ -30,7 +30,7 @@ case "$(bashio::string.lower "$(bashio::config 'log_level' 'info')")" in
     warning)
         info_target='none'
         ;;
-    error|fatal)
+    error | fatal)
         info_target='none'
         warning_target='none'
         ;;
